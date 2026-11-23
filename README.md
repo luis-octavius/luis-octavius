@@ -1,33 +1,43 @@
-Hello, I'm Luis Octávio, I'm currently studying **System Analysis and Development**. I have a masters's degree at Philosophy that gave me a strong analytical process of thinking to tackle and understand logical problems, which I really enjoy. 
-
-I am currently working as a Software Developer Internet at Katalyst Data Management. 
-
-<h2 align="left">Skills</h3>
-
-<p align="left">
-  <a href="https://skillicons.dev">
-    <h3>Front-end</h2>
-    <img src="https://skillicons.dev/icons?i=ts,react,tailwind,html,css,mui,react-query"/>
-    <h3>Back end</h2>
-    <img src="https://skillicons.dev/icons?i=ts,cs,dotnet,nodejs,aws,postgres,go,python,prisma,express"/>
-    <h3>Tools</h3>
-    <img src="https://skillicons.dev/icons?i=linux,bash,git,npm,docker,vite,postman"/>
-    <h3>Learning</h3>
-    <img src="https://skillicons.dev/icons?i=rust"/>
-  </a>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=blur&height=300&color=gradient&section=header&reversal=false&text=Luis+Oct%C3%A1vio&textBg=false&fontColor=2765F5&fontSize=40&fontAlign=50&fontAlignY=50&animation=fadeIn&rotate=0&stroke=000000&strokeWidth=2&descSize=20&descAlign=50&descAlignY=60" />
 </p>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&width=435&lines=Full-stack+Developer;Philosophy+Master's;Go+%7C+C%23+%7C+React" />
+</p>
+
+Hello, I'm Luis Octávio, I'm currently studying **System Analysis and Development**. I have a master's degree in Philosophy that gave me a strong analytical way of thinking to tackle and understand logical problems, which I really enjoy.
+
+<div align="center">
+
+<h2>Skills</h2>
+
+<h3>Front-end</h3>
+<img src="https://skillicons.dev/icons?i=ts,react,html,css,mui" />
+
+<h3>Back end</h3>
+<img src="https://skillicons.dev/icons?i=cs,dotnet,nodejs,aws,postgres,go,python,express" />
+
+<h3>Tools</h3>
+<img src="https://skillicons.dev/icons?i=linux,bash,git,npm,docker,vite,postman" />
+
+<h3>Learning</h3>
+<img src="https://skillicons.dev/icons?i=rust,c" />
+
+</div>
+
 ### Current Projects
-- [Akrasía](https://github.com/luis-octavius/akrasia) — CLI task manager in Go with SQLite and Cobra with 15+ commands, streak tracking, cron jobs, unit tests timezone-aware and Docker. Active development (150+ commits). The name is based on the greek concept that describes the lack of self control. 
 
-### Contact 
-<a href="mailto:luisoctavio.sc@proton.me">Send me an email</a>  
-<a href="https://www.linkedin.com/in/luis-octavio/">LinkedIn</a>
+- [Akrasia](https://github.com/luis-octavius/akrasia) — CLI task manager in Go with SQLite and Cobra, featuring 15+ commands, streak tracking, cron jobs, timezone-aware unit tests, and Docker. Active development (150+ commits). The name comes from the Greek concept describing a lack of self-control.
 
-<br>
-<br>
+### Contact
 
-<p align="right" margin=0>
-<img src="https://github-stats-extended.vercel.app/api?username=luis-octavius&theme=nightowl" />
-<img src="https://github-stats-extended.vercel.app/api/top-langs?username=luis-octavius&layout=compact&langs_count=8&theme=nightowl" />
+<p align="center">
+  <a href="mailto:luisoctavio.sc@proton.me">Send me an email</a> ·
+  <a href="https://www.linkedin.com/in/luis-octavio/">LinkedIn</a>
+</p>
+
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=luis-octavius&theme=nightowl" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=luis-octavius&layout=compact&langs_count=8&theme=nightowl" />
 </p>
