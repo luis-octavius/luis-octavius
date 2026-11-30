@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=blur&height=300&color=gradient&section=header&reversal=false&text=Luis+Oct%C3%A1vio&textBg=false&fontColor=2765F5&fontSize=40&fontAlign=50&fontAlignY=50&animation=fadeIn&rotate=0&stroke=000000&strokeWidth=2&descSize=20&descAlign=50&descAlignY=60" />
+  <img src="https://capsule-render.vercel.app/api?type=blur&height=300&color=timeGradient&section=header&reversal=false&text=Luis+Oct%C3%A1vio&textBg=false&fontColor=712F99&fontSize=50&fontAlign=50&fontAlignY=50&animation=fadeIn&rotate=0&stroke=fffffff&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&width=435&lines=Full-stack+Developer;Philosophy+Master's;Go+%7C+C%23+%7C+React" />
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono+Nerdfont&duration=3004&pause=1000&color=8940F7&center=true&width=435&lines=Full-stack+Developer;Philosophy+Master's;C%23+%7C+Go+%7C+TypeScript" alt="Typing SVG" /></a>
 </p>
 
 Hello, I'm Luis Octávio, I'm currently studying **System Analysis and Development**. I have a master's degree in Philosophy that gave me a strong analytical way of thinking to tackle and understand logical problems, which I really enjoy.
