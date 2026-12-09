@@ -22,7 +22,7 @@ Hello, I'm Luis Octávio, I'm currently studying **System Analysis and Developme
 <img src="https://skillicons.dev/icons?i=linux,bash,git,npm,docker,vite,postman,vim,emacs" />
 
 <h3>Learning</h3>
-<img src="https://skillicons.dev/icons?i=rust,c" />
+<img src="https://skillicons.dev/icons?i=rust,godot,elasticsearch,azure" />
 
 </div>
 
