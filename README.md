@@ -38,6 +38,6 @@ Hello, I'm Luis Octávio, I'm currently studying **System Analysis and Developme
 </p>
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=luis-octavius&theme=nightowl" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=luis-octavius&layout=compact&langs_count=8&theme=nightowl" />
+  <img src="https://github-stats-extended.vercel.app/api?username=luis-octavius&show_icons=true&include_all_commits=true&theme=great-gatsby" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=luis-octavius&layout=compact&langs_count=8&theme=great-gatsby" />
 </p>
