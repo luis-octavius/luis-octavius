@@ -1,43 +1,67 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=blur&height=300&color=timeGradient&section=header&reversal=false&text=Luis+Oct%C3%A1vio&textBg=false&fontColor=712F99&fontSize=50&fontAlign=50&fontAlignY=50&animation=fadeIn&rotate=0&stroke=fffffff&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60" />
+  <img src="https://capsule-render.vercel.app/api?type=blur&height=220&color=timeGradient&section=header&reversal=false&text=Luis+Oct%C3%A1vio&textBg=false&fontColor=712F99&fontSize=50&fontAlign=50&fontAlignY=50&animation=fadeIn&rotate=0" alt="Luis Octávio" />
 </p>
 
 <p align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono+Nerdfont&duration=3004&pause=1000&color=8940F7&center=true&width=435&lines=Full-stack+Developer;Philosophy+Master's;C%23+%7C+Go+%7C+TypeScript" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&duration=3000&pause=1000&color=8940F7&center=true&vCenter=true&width=480&lines=Full-Stack+Developer;Software+Developer+Intern+%40+Katalyst;Philosophy+Master's;C%23+%7C+Go+%7C+TypeScript" alt="Typing SVG" />
+  </a>
 </p>
 
-Hello, I'm Luis Octávio, I'm currently studying **System Analysis and Development**. I have a master's degree in Philosophy that gave me a strong analytical way of thinking to tackle and understand logical problems, which I really enjoy.
+<p align="center">
+  <a href="mailto:luisoctavio.sc@proton.me">
+    <img src="https://img.shields.io/badge/Email-luisoctavio.sc%40proton.me-712F99?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://www.linkedin.com/in/luis-octavio/">
+    <img src="https://img.shields.io/badge/LinkedIn-luis--octavio-8940F7?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
+
+---
+
+## About Me
+
+Hi, I'm **Luis Octávio** — a developer who enjoys breaking down complex, logical problems and building reliable software.
+
+- **Work:** Software Developer Intern at **Katalyst Data Management**, working with oil & gas data
+- **Education:** Studying **System Analysis and Development**
+- **Background:** **Master's degree in Philosophy**, which sharpened my analytical thinking and structured problem-solving
+- **Focus:** `C#`, `Go`, `TypeScript`, and backend/data-driven systems
+
+---
+
+## Tech Stack
 
 <div align="center">
 
-<h2>Skills</h2>
+#### Frontend
+<img src="https://skillicons.dev/icons?i=ts,react,mui" alt="Frontend skills" />
 
-<h3>Front-end</h3>
-<img src="https://skillicons.dev/icons?i=ts,react,html,css,mui" />
+#### Backend
+<img src="https://skillicons.dev/icons?i=cs,dotnet,go,python,postgres,aws" alt="Backend skills" />
 
-<h3>Back end</h3>
-<img src="https://skillicons.dev/icons?i=cs,dotnet,nodejs,aws,postgres,go,python,express" />
+#### Tools & Environment
+<img src="https://skillicons.dev/icons?i=linux,bash,git,npm,docker,vite,postman,vim,emacs" alt="Tools and environment" />
 
-<h3>Tools</h3>
-<img src="https://skillicons.dev/icons?i=linux,bash,git,npm,docker,vite,postman,vim,emacs" />
-
-<h3>Learning</h3>
-<img src="https://skillicons.dev/icons?i=rust,godot,elasticsearch,azure" />
+#### Currently Learning
+<img src="https://skillicons.dev/icons?i=rust,godot,elasticsearch,azure" alt="Currently learning" />
 
 </div>
 
-### Current Projects
+---
 
-- [Akrasia](https://github.com/luis-octavius/akrasia) — CLI task manager in Go with SQLite and Cobra, featuring 15+ commands, streak tracking, cron jobs, timezone-aware unit tests, and Docker. Active development (150+ commits). The name comes from the Greek concept describing a lack of self-control.
+## Featured Projects
 
-### Contact
+| Project | Description |
+| :--- | :--- |
+| **[Akrasia](https://github.com/luis-octavius/akrasia)** | CLI task manager built with **Go**, **SQLite**, and **Cobra** featuring 15+ commands, streak tracking, cron jobs, timezone-aware unit tests, and **Docker**. Actively developed (150+ commits). Named after the Greek concept describing a lack of self-control. |
+| **[Cintia](https://github.com/luis-octavius/cintia)** | Personal study and organization application designed to help structure learning and day-to-day productivity. |
+
+---
+
+## GitHub Stats
 
 <p align="center">
-  <a href="mailto:luisoctavio.sc@proton.me">Send me an email</a> ·
-  <a href="https://www.linkedin.com/in/luis-octavio/">LinkedIn</a>
-</p>
-
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=luis-octavius&show_icons=true&include_all_commits=true&theme=great-gatsby" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=luis-octavius&layout=compact&langs_count=8&theme=great-gatsby" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=luis-octavius&show_icons=true&include_all_commits=true&hide_border=true&theme=midnight-purple" alt="GitHub Stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs?username=luis-octavius&layout=compact&langs_count=8&hide_border=true&theme=midnight-purple" alt="Top Languages" />
 </p>
